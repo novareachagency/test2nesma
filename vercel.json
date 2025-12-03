@@ -1,0 +1,9 @@
+{
+  "rewrites": [
+    { "source": "/(.*)", "destination": "/nesmadigital.html" },
+    {"source": "(.*)", "destination": "/service.html" },
+    {"source": "(.*)", "destination": "/contact.html" },
+    {"source": "(.*)", "destination": "/about.html" },
+    {"source": "(.*)", "destination": "/ourwork.html" }
+  ]
+}
